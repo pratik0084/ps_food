@@ -1,0 +1,24 @@
+import mongoose from "mongoose";
+
+const foodSchema = new mongoose.Schema({
+  name: {
+    type: String,
+    required: true
+  },
+  category: {
+    type: String,
+    required: true
+  },
+  price: {
+    type: Number,
+    required: true
+  },
+  image: {
+    type: String, // "CAKE/CAKE1.jpg.jpeg"
+    required: true
+  }
+});
+
+const foodModel = mongoose.model("food", foodSchema);
+
+export default foodModel;
